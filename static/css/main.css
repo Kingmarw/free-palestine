@@ -1,0 +1,54 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    display: flex;
+    background-color: #000;
+    color: #fff;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 15px;
+    background-color: #F7F7F7F7;
+}
+.flags-row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.flag-img{
+    width: 120px;
+    max-width: 45%;
+    height: auto;
+    border-radius: 6px;
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: none;
+}
+form input{
+    border: 1px solid #333;
+    outline: none;
+    margin: 5px;
+    padding: 10px;
+}
+form button{
+    cursor: pointer;
+    margin-top: 15px;
+    background-color: #333;
+    padding: 15px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+h1{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
