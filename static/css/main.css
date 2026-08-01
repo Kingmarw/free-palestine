@@ -52,3 +52,17 @@ h1{
     font-size: 2rem;
     margin-bottom: 15px;
 }
+
+
+p{
+    margin-top: 15px;
+    color: #000000;
+}
+a{
+    color: #fff;
+    background-color: #000000f7;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
